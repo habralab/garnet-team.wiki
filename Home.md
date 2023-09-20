@@ -1,4 +1,6 @@
-# ♨️ GARNet - Group Activity and Rating Network
+<div align="center">
+<img height="200px" alt="GARNet" src="https://github.com/habralab/garnet-team/assets/17460456/60aeac14-8ed2-40dc-887f-90a4a26a3cf1"/>
+</div>
 
 ## Проблематика (гипотеза)
 
